@@ -1,0 +1,14 @@
+*.exe
+*.dll
+*.pdb
+*.bin
+*.sec
+*.log
+*.toml
+.env*
+.vs/
+bin/
+obj/
+sandbox-*/
+WebView/
+
